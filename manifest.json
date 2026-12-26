@@ -1,0 +1,27 @@
+{
+  "name": "ヘンニュウウケイレ｜編入生の受け入れと学習の履歴",
+  "short_name": "ヘンニュウウケイレ",
+  "description": "帰国・海外・国内からの編入生を迎える準備を、初めての登校日から逆算したチェックリストにします。担任・教務・養護・事務の分担つき。教科ごとに「どこまで習ったか」を書きこむと、まだ習っていない所の補充計画ができます。学級の子への伝え方、最初の1",
+  "id": "/hennyuu-ukeire/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#0d9488",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
